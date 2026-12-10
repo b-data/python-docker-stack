@@ -61,7 +61,7 @@ docker build \
   --build-arg BASE_IMAGE=ubuntu \
   --build-arg BASE_IMAGE_TAG=26.04 \
   --build-arg CUDA_IMAGE=nvidia/cuda \
-  --build-arg CUDA_VERSION=13.5.0 \
+  --build-arg CUDA_VERSION=13.5.1 \
   --build-arg CUDA_IMAGE_SUBTAG=runtime-ubuntu26.04 \
   --build-arg PYTHON_VERSION=3.15.1 \
   -t cuda/python/ver \
